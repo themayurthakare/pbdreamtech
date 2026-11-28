@@ -2,7 +2,11 @@ import { Link, useParams } from "react-router-dom";
 import { courses } from "../data/courses";
 
 function slugify(value) {
-  return value.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  return value
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
 }
 
 export default function CourseDetails() {
@@ -13,7 +17,6 @@ export default function CourseDetails() {
     return (
       <section className="section container narrow">
         <h1>Course not found</h1>
-        <p className="lead">That course may have moved—or it’s playing hide-and-seek.</p>
         <Link className="button" to="/courses">View all courses</Link>
       </section>
     );
@@ -29,10 +32,20 @@ export default function CourseDetails() {
         <h1>{course.title}</h1>
         <p className="lead">{course.description}</p>
 
-        <div className="course-detail-actions">
-          <Link className="button" to="/contact">Enquire about this course</Link>
-          <Link className="button button-outline" to="/courses">Explore other courses</Link>
-        </div>
+        <p><strong>Duration:</strong> {course.duration}</p>
+        <p><strong>Training mode:</strong> {course.mode}</p>
+
+        <h2>What you’ll learn</h2>
+        <ul>
+          {course.syllabus.map((topic) => <li key={topic}>{topic}</li>)}
+        </ul>
+
+        <h2>Practical projects</h2>
+        <ul>
+          {course.projects.map((project) => <li key={project}>{project}</li>)}
+        </ul>
+
+        <Link className="button" to="/contact">Enquire about this course</Link>
       </div>
     </section>
   );

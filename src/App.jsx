@@ -321,6 +321,7 @@ import About from "./pages/About";
 import Courses from "./pages/Courses";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
+import CourseDetails from "./pages/CourseDetails";
 
 export default function App() {
   return (
@@ -331,7 +332,7 @@ export default function App() {
         <Route path="/courses" element={<Courses />} />
         <Route path="/services" element={<Services />} />
         <Route path="/contact" element={<Contact />} />
-        
+        <Route path="/courses/:courseId" element={<CourseDetails />} />
       </Route>
     </Routes>
   );
