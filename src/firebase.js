@@ -2,12 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCmQ1HbrVitxNdypQi4s7B9ymHbPpB1ZYw",
-  authDomain: "pbdreamtech-dcd18.firebaseapp.com",
-  projectId: "pbdreamtech-dcd18",
-  storageBucket: "pbdreamtech-dcd18.firebasestorage.app",
-  messagingSenderId: "67372131374",
-  appId: "1:67372131374:web:0f7751668ac17616f42bbf",
+  apiKey: "AIzaSyBPDcs5OG4BiFaFheBE_Lollao4ZeLmkqQ",
+  authDomain: "pbdreamtech-976b8.firebaseapp.com",
+  projectId: "pbdreamtech-976b8",
+  storageBucket: "pbdreamtech-976b8.firebasestorage.app",
+  messagingSenderId: "357939064372",
+  appId: "1:357939064372:web:dd07162c7c98e824e5a461",
 };
 
 const app = initializeApp(firebaseConfig);
